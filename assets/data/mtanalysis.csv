@@ -1,0 +1,461 @@
+project_id,project_name,government_agency,vendor_name,sector,region,contract_value_inr,value_estimated,issue_date,deadline_date,data_source,risk_hint
+P001,Urban Road Widening Project,Ministry of Road Transport & Highways,Not Disclosed,Infrastructure,Delhi,52000000,TRUE,02-01-2025,20-01-2025,CivicDataLab,Short bidding window
+P002,Government Primary School Renovation,Department of Education,Not Disclosed,Education,Bihar,14000000,TRUE,03-01-2025,18-01-2025,CivicDataLab,Compressed tender timeline
+P003,District Hospital Electrical Upgrade,Ministry of Health & Family Welfare,Not Disclosed,Health,Madhya Pradesh,23000000,TRUE,04-01-2025,22-01-2025,CivicDataLab,High public impact project
+P004,Storm Water Drain Improvement,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Maharashtra,39000000,TRUE,05-01-2025,25-01-2025,CivicDataLab,Urban flood-risk mitigation
+P005,Municipal Solid Waste Processing Unit,Ministry of Environment,Not Disclosed,Environment,Chhattisgarh,36000000,TRUE,06-01-2025,26-01-2025,CivicDataLab,Environmental compliance complexity
+P006,Rural Drinking Water Pipeline Extension,Ministry of Jal Shakti,Not Disclosed,Water,Rajasthan,28000000,TRUE,07-01-2025,24-01-2025,CivicDataLab,Single-bidder risk
+P007,Public Housing Repair Works,Ministry of Housing & Urban Affairs,Not Disclosed,Housing,Uttar Pradesh,26000000,TRUE,08-01-2025,28-01-2025,CivicDataLab,Repeated regional tenders
+P008,Urban Street Lighting Modernisation,Ministry of Power,Not Disclosed,Energy,Tamil Nadu,31000000,TRUE,09-01-2025,29-01-2025,CivicDataLab,Capital-intensive municipal work
+P009,Smart City Surveillance Network,Ministry of Electronics & IT,Not Disclosed,IT,Karnataka,48000000,TRUE,10-01-2025,30-01-2025,CivicDataLab,High-value technology procurement
+P010,Bus Terminal Redevelopment Project,Ministry of Transport,Not Disclosed,Transport,Haryana,42000000,TRUE,11-01-2025,31-01-2025,CivicDataLab,Urban mobility priority
+P011,Rural Health Sub-Centre Construction,Ministry of Health & Family Welfare,Not Disclosed,Health,Uttar Pradesh,16000000,TRUE,12-01-2025,27-01-2025,CivicDataLab,Healthcare access urgency
+P012,Government College Laboratory Upgrade,Department of Higher Education,Not Disclosed,Education,Odisha,18000000,TRUE,13-01-2025,28-01-2025,CivicDataLab,Specialised equipment procurement
+P013,Urban Water Treatment Plant Upgrade,Ministry of Jal Shakti,Not Disclosed,Water,Gujarat,35000000,TRUE,14-01-2025,02-02-2025,CivicDataLab,Large-scale utility project
+P014,Municipal Road Resurfacing Scheme,Ministry of Road Transport & Highways,Not Disclosed,Infrastructure,West Bengal,33000000,TRUE,15-01-2025,03-02-2025,CivicDataLab,Multiple contracts in same district
+P015,Public Library Digitisation Program,Ministry of Culture,Not Disclosed,IT,Delhi,12000000,TRUE,16-01-2025,31-01-2025,CivicDataLab,Small contract with high visibility
+P016,Rural Electrification Expansion,Ministry of Power,Not Disclosed,Energy,Jharkhand,29000000,TRUE,17-01-2025,05-02-2025,CivicDataLab,Remote area execution risk
+P017,Urban Sewerage Network Repair,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Punjab,34000000,TRUE,18-01-2025,06-02-2025,CivicDataLab,Complex underground works
+P018,Public Sports Complex Construction,Ministry of Youth Affairs & Sports,Not Disclosed,Infrastructure,Kerala,27000000,TRUE,19-01-2025,07-02-2025,CivicDataLab,Event-driven urgency
+P019,Government Warehouse Roofing Upgrade,Ministry of Consumer Affairs,Not Disclosed,Infrastructure,Himachal Pradesh,21000000,TRUE,20-01-2025,08-02-2025,CivicDataLab,Weather-sensitive timeline
+P020,Rural Road Connectivity Scheme,Ministry of Rural Development,Not Disclosed,Infrastructure,Assam,37000000,TRUE,21-01-2025,10-02-2025,CivicDataLab,Monsoon-related execution risk
+P021,Indira Gandhi International Airport Terminal Ops,Ministry of Civil Aviation,Delhi International Airport Ltd,Aviation,Delhi,140000000,TRUE,01-01-2024,01-01-2029,MoCA,Major hub concentration
+P022,Chhatrapati Shivaji Airport Ground Handling,Ministry of Civil Aviation,Mumbai International Airport Ltd,Aviation,Maharashtra,150000000,TRUE,01-01-2024,01-01-2029,MoCA,High traffic monopoly
+P023,Rajiv Gandhi Airport Cargo Expansion,Ministry of Civil Aviation,GMR Airports,Aviation,Telangana,110000000,TRUE,01-01-2024,01-01-2029,MoCA,Private operator dominance
+P024,Kempegowda Airport Utility Services,Ministry of Civil Aviation,Bangalore International Airport Ltd,Aviation,Karnataka,130000000,TRUE,01-01-2024,01-01-2029,MoCA,Repeated operator awards
+P025,Sardar Vallabhbhai Patel Airport Ops,Ministry of Civil Aviation,Adani Airports,Aviation,Gujarat,120000000,TRUE,01-01-2024,01-01-2029,MoCA,Same vendor across states
+P026,Jaipur Airport Passenger Services,Ministry of Civil Aviation,Adani Airports,Aviation,Rajasthan,98000000,TRUE,01-01-2024,01-01-2029,MoCA,Vendor regional dominance
+P027,Thiruvananthapuram Airport Maintenance,Ministry of Civil Aviation,Adani Airports,Aviation,Kerala,105000000,TRUE,01-01-2024,01-01-2029,MoCA,Long-term concession risk
+P028,Amritsar Airport Security Services,Ministry of Civil Aviation,AAI,Aviation,Punjab,76000000,TRUE,01-01-2024,01-01-2029,MoCA,Single-agency oversight
+P029,Bhubaneswar Airport IT Systems,Ministry of Civil Aviation,AAI,Aviation,Odisha,82000000,TRUE,01-01-2024,01-01-2029,MoCA,Technology upgrade complexity
+P030,Guwahati Airport Terminal Services,Ministry of Civil Aviation,AAI,Aviation,Assam,88000000,TRUE,01-01-2024,01-01-2029,MoCA,Regional hub concentration
+P031,Patna Airport Facilities Upgrade,Ministry of Civil Aviation,AAI,Aviation,Bihar,79000000,TRUE,01-01-2024,01-01-2029,MoCA,Public sector dominance
+P032,Raipur Airport Cargo Handling,Ministry of Civil Aviation,Adani Airports,Aviation,Chhattisgarh,91000000,TRUE,01-01-2024,01-01-2029,MoCA,Vendor repeat pattern
+P033,Indore Airport Commercial Ops,Ministry of Civil Aviation,Adani Airports,Aviation,Madhya Pradesh,87000000,TRUE,01-01-2024,01-01-2029,MoCA,Revenue-linked concession
+P034,Lucknow Airport Passenger Services,Ministry of Civil Aviation,Adani Airports,Aviation,Uttar Pradesh,99000000,TRUE,01-01-2024,01-01-2029,MoCA,High passenger growth
+P035,Ahmedabad Airport Runway Maintenance,Ministry of Civil Aviation,Adani Airports,Aviation,Gujarat,115000000,TRUE,01-01-2024,01-01-2029,MoCA,Repeated state-level awards
+P036,Trichy Airport Terminal Services,Ministry of Civil Aviation,AAI,Aviation,Tamil Nadu,84000000,TRUE,01-01-2024,01-01-2029,MoCA,PSU managed airport
+P037,Calicut Airport Safety Systems,Ministry of Civil Aviation,AAI,Aviation,Kerala,81000000,TRUE,01-01-2024,01-01-2029,MoCA,Safety-critical contract
+P038,Ranchi Airport Facility Ops,Ministry of Civil Aviation,AAI,Aviation,Jharkhand,75000000,TRUE,01-01-2024,01-01-2029,MoCA,Single operator oversight
+P039,Srinagar Airport Terminal Support,Ministry of Civil Aviation,AAI,Aviation,Jammu & Kashmir,83000000,TRUE,01-01-2024,01-01-2029,MoCA,Strategic location
+P040,Dehradun Airport Ground Services,Ministry of Civil Aviation,AAI,Aviation,Uttarakhand,72000000,TRUE,01-01-2024,01-01-2029,MoCA,Low competition region
+P041,Shimla Airport Passenger Services,Ministry of Civil Aviation,AAI,Aviation,Himachal Pradesh,68000000,TRUE,01-01-2024,01-01-2029,MoCA,Hill airport low competition
+P042,Agartala Airport Terminal Operations,Ministry of Civil Aviation,AAI,Aviation,Tripura,74000000,TRUE,01-01-2024,01-01-2029,MoCA,Single operator dominance
+P043,Port Blair Airport Ground Handling,Ministry of Civil Aviation,AAI,Aviation,Andaman & Nicobar,72000000,TRUE,01-01-2024,01-01-2029,MoCA,Remote location monopoly
+P044,Leh Airport Infrastructure Support,Ministry of Civil Aviation,AAI,Aviation,Ladakh,69000000,TRUE,01-01-2024,01-01-2029,MoCA,Strategic region contract
+P045,Dibrugarh Airport Facility Services,Ministry of Civil Aviation,AAI,Aviation,Assam,76000000,TRUE,01-01-2024,01-01-2029,MoCA,Regional hub management
+P046,Urban Flyover Structural Repairs,Ministry of Road Transport & Highways,Not Disclosed,Infrastructure,Telangana,41000000,TRUE,01-02-2025,20-02-2025,CivicDataLab,High traffic disruption risk
+P047,Government Polytechnic Building Upgrade,Department of Technical Education,Not Disclosed,Education,Maharashtra,19000000,TRUE,03-02-2025,22-02-2025,CivicDataLab,Specialised construction work
+P048,Public District Court Renovation,Ministry of Law & Justice,Not Disclosed,Infrastructure,Kerala,23000000,TRUE,05-02-2025,24-02-2025,CivicDataLab,Security-sensitive project
+P049,Urban Flood Control Channel Works,Ministry of Jal Shakti,Not Disclosed,Water,West Bengal,37000000,TRUE,06-02-2025,26-02-2025,CivicDataLab,Seasonal execution risk
+P050,Municipal Bus Depot Electrification,Ministry of Transport,Not Disclosed,Energy,Delhi,34000000,TRUE,08-02-2025,28-02-2025,CivicDataLab,EV infrastructure rollout
+P051,Rural Cold Storage Facility,Ministry of Food Processing Industries,Not Disclosed,Infrastructure,Uttar Pradesh,28000000,TRUE,10-02-2025,01-03-2025,CivicDataLab,Agricultural supply-chain impact
+P052,Public Veterinary Hospital Construction,Department of Animal Husbandry,Not Disclosed,Health,Haryana,17000000,TRUE,12-02-2025,02-03-2025,CivicDataLab,Rural service delivery
+P053,Urban Affordable Housing Block,Ministry of Housing & Urban Affairs,Not Disclosed,Housing,Chhattisgarh,45000000,TRUE,14-02-2025,05-03-2025,CivicDataLab,High beneficiary impact
+P054,State Government Office Digitisation,Department of IT,Not Disclosed,IT,Rajasthan,22000000,TRUE,16-02-2025,07-03-2025,CivicDataLab,Data security considerations
+P055,Public Stadium Seating Upgrade,Ministry of Youth Affairs & Sports,Not Disclosed,Infrastructure,Punjab,26000000,TRUE,18-02-2025,10-03-2025,CivicDataLab,Event-linked urgency
+P056,Urban Sewer Line Rehabilitation,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Tamil Nadu,39000000,TRUE,20-02-2025,12-03-2025,CivicDataLab,Underground utility complexity
+P057,Government Guest House Renovation,Ministry of Tourism,Not Disclosed,Housing,Goa,21000000,TRUE,22-02-2025,14-03-2025,CivicDataLab,Hospitality standards compliance
+P058,Public Warehouse Cold Chain Upgrade,Ministry of Consumer Affairs,Not Disclosed,Infrastructure,Madhya Pradesh,33000000,TRUE,24-02-2025,16-03-2025,CivicDataLab,Storage efficiency risk
+P059,Urban Traffic Signal Modernisation,Ministry of Road Transport & Highways,Not Disclosed,Transport,Karnataka,36000000,TRUE,26-02-2025,18-03-2025,CivicDataLab,Smart city integration
+P060,State Library Digitisation Project,Ministry of Culture,Not Disclosed,IT,Tamil Nadu,15000000,TRUE,28-02-2025,20-03-2025,CivicDataLab,Cultural data preservation
+P061,Rural Flood Protection Embankment,Ministry of Jal Shakti,Not Disclosed,Water,Bihar,34000000,TRUE,02-03-2025,22-03-2025,CivicDataLab,Monsoon sensitivity
+P062,Government Skill Training Centre,Ministry of Skill Development,Not Disclosed,Education,Odisha,20000000,TRUE,04-03-2025,24-03-2025,CivicDataLab,Employment generation
+P063,Urban Public Park Redevelopment,Ministry of Environment,Not Disclosed,Infrastructure,Delhi,27000000,TRUE,06-03-2025,26-03-2025,CivicDataLab,Environmental clearance
+P064,State Archive Digitisation,Department of Records,Not Disclosed,IT,West Bengal,18000000,TRUE,08-03-2025,28-03-2025,CivicDataLab,Historical data handling
+P065,Rural Health Equipment Procurement,Ministry of Health & Family Welfare,Not Disclosed,Health,Assam,16000000,TRUE,10-03-2025,30-03-2025,CivicDataLab,Medical supply urgency
+P066,Urban Bus Rapid Transit Lane Works,Ministry of Transport,Not Disclosed,Infrastructure,Gujarat,42000000,TRUE,12-03-2025,02-04-2025,CivicDataLab,Traffic diversion risk
+P067,Public Museum Climate Control System,Ministry of Culture,Not Disclosed,Infrastructure,Rajasthan,19000000,TRUE,14-03-2025,04-04-2025,CivicDataLab,Artifact preservation
+P068,Government Printing Press Upgrade,Department of Publications,Not Disclosed,Infrastructure,Maharashtra,23000000,TRUE,16-03-2025,06-04-2025,CivicDataLab,Secure document handling
+P069,Urban Lake Restoration Project,Ministry of Environment,Not Disclosed,Water,Karnataka,31000000,TRUE,18-03-2025,08-04-2025,CivicDataLab,Ecological sensitivity
+P070,State Secretariat Power Backup System,Ministry of Power,Not Disclosed,Energy,Telangana,26000000,TRUE,20-03-2025,10-04-2025,CivicDataLab,Critical infrastructure
+P071,Rural Internet Connectivity Expansion,Ministry of Electronics & IT,Not Disclosed,IT,Jharkhand,29000000,TRUE,22-03-2025,12-04-2025,CivicDataLab,Digital inclusion
+P072,Urban Fire Station Modernisation,Ministry of Home Affairs,Not Disclosed,Infrastructure,Delhi,35000000,TRUE,24-03-2025,14-04-2025,CivicDataLab,Emergency response upgrade
+P073,Public Crematorium Electrification,Ministry of Power,Not Disclosed,Energy,Uttar Pradesh,22000000,TRUE,26-03-2025,16-04-2025,CivicDataLab,Environmental compliance
+P074,State Police Training Facility Upgrade,Ministry of Home Affairs,Not Disclosed,Infrastructure,Madhya Pradesh,41000000,TRUE,28-03-2025,18-04-2025,CivicDataLab,Security-sensitive project
+P075,Urban Storm Shelter Construction,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Odisha,30000000,TRUE,30-03-2025,20-04-2025,CivicDataLab,Disaster preparedness
+P076,Public Fish Market Redevelopment,Ministry of Fisheries,Not Disclosed,Infrastructure,Kerala,24000000,TRUE,01-04-2025,22-04-2025,CivicDataLab,Local economy impact
+P077,State Botanical Garden Expansion,Ministry of Environment,Not Disclosed,Infrastructure,West Bengal,27000000,TRUE,03-04-2025,24-04-2025,CivicDataLab,Environmental safeguards
+P078,Urban Cycle Track Development,Ministry of Road Transport & Highways,Not Disclosed,Transport,Haryana,29000000,TRUE,05-04-2025,26-04-2025,CivicDataLab,Sustainable mobility
+P079,Government Archives Storage Facility,Department of Records,Not Disclosed,Infrastructure,Bihar,21000000,TRUE,07-04-2025,28-04-2025,CivicDataLab,Long-term data preservation
+P080,Public Community Hall Construction,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Tripura,18000000,TRUE,09-04-2025,30-04-2025,CivicDataLab,Community service delivery
+P081,KG Basin Offshore Gas Block,Ministry of Petroleum & Natural Gas,Reliance Industries,Oil & Gas,Andhra Pradesh,320000000,TRUE,01-03-2025,01-03-2026,MoPNG,Private sector dominance
+P082,KG Basin Onshore Exploration Area,Ministry of Petroleum & Natural Gas,Reliance Industries,Oil & Gas,Andhra Pradesh,280000000,TRUE,05-03-2025,05-03-2026,MoPNG,Repeated basin allocation
+P083,Mumbai Offshore Oil Block A1,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Mumbai Offshore,260000000,TRUE,10-03-2025,10-03-2026,MoPNG,High offshore value
+P084,Mumbai Offshore Oil Block A2,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Mumbai Offshore,270000000,TRUE,15-03-2025,15-03-2026,MoPNG,PSU dominance
+P085,Assam Onshore Oil Block D1,Ministry of Petroleum & Natural Gas,Oil India Ltd,Oil & Gas,Assam,210000000,TRUE,20-03-2025,20-03-2026,MoPNG,Regional monopoly
+P086,Assam Onshore Gas Block D2,Ministry of Petroleum & Natural Gas,Oil India Ltd,Oil & Gas,Assam,220000000,TRUE,25-03-2025,25-03-2026,MoPNG,Repeated operator presence
+P087,Cambay Basin Oil Block C1,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Gujarat,190000000,TRUE,01-04-2025,01-04-2026,MoPNG,Repeated basin awards
+P088,Cambay Basin Oil Block C2,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Gujarat,180000000,TRUE,05-04-2025,05-04-2026,MoPNG,PSU dominance
+P089,Rajasthan Onshore Exploration Block,Ministry of Petroleum & Natural Gas,Cairn India,Oil & Gas,Rajasthan,230000000,TRUE,10-04-2025,10-04-2026,MoPNG,Large concession area
+P090,Barmer Oil Field Development,Ministry of Petroleum & Natural Gas,Cairn India,Oil & Gas,Rajasthan,250000000,TRUE,15-04-2025,15-04-2026,MoPNG,High resource value
+P091,Krishna Offshore Gas Field Phase II,Ministry of Petroleum & Natural Gas,Reliance Industries,Oil & Gas,Krishna Basin,300000000,TRUE,20-04-2025,20-04-2026,MoPNG,Resource concentration
+P092,Mahanadi Offshore Gas Block,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Odisha Offshore,270000000,TRUE,25-04-2025,25-04-2026,MoPNG,High-value offshore asset
+P093,Cauvery Basin Gas Block,Ministry of Petroleum & Natural Gas,Cairn India,Oil & Gas,Tamil Nadu,210000000,TRUE,01-05-2025,01-05-2026,MoPNG,Repeat private operator
+P094,Tripura Onshore Gas Block,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Tripura,170000000,TRUE,05-05-2025,05-05-2026,MoPNG,Public sector concentration
+P095,Arakan Basin Offshore Block,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Andaman Offshore,290000000,TRUE,10-05-2025,10-05-2026,MoPNG,Strategic offshore location
+P096,Godavari Basin Gas Area,Ministry of Petroleum & Natural Gas,Reliance Industries,Oil & Gas,Godavari Basin,310000000,TRUE,15-05-2025,15-05-2026,MoPNG,Private dominance
+P097,Satpura Onshore Oil Block,Ministry of Petroleum & Natural Gas,Oil India Ltd,Oil & Gas,Madhya Pradesh,200000000,TRUE,20-05-2025,20-05-2026,MoPNG,New exploration zone
+P098,Konkan Offshore Oil Block,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Konkan Offshore,260000000,TRUE,25-05-2025,25-05-2026,MoPNG,Offshore PSU dominance
+P099,Kerala Offshore Gas Block,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Kerala Offshore,240000000,TRUE,30-05-2025,30-05-2026,MoPNG,Strategic coastal asset
+P100,Nagaland Onshore Gas Area,Ministry of Petroleum & Natural Gas,Oil India Ltd,Oil & Gas,Nagaland,180000000,TRUE,01-06-2025,01-06-2026,MoPNG,Low competition region
+P101,Mahanadi Offshore Gas Block Phase II,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Odisha Offshore,280000000,TRUE,05-06-2025,05-06-2026,MoPNG,Offshore PSU dominance
+P102,Godavari Basin Gas Field Expansion,Ministry of Petroleum & Natural Gas,Reliance Industries,Oil & Gas,Andhra Pradesh,330000000,TRUE,10-06-2025,10-06-2026,MoPNG,Private sector concentration
+P103,Barmer Oil Field Infrastructure Phase III,Ministry of Petroleum & Natural Gas,Cairn India,Oil & Gas,Rajasthan,260000000,TRUE,15-06-2025,15-06-2026,MoPNG,High resource value
+P104,Assam Onshore Oil Block Extension,Ministry of Petroleum & Natural Gas,Oil India Ltd,Oil & Gas,Assam,220000000,TRUE,20-06-2025,20-06-2026,MoPNG,Regional PSU monopoly
+P105,Mumbai Offshore Gas Compression Unit,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Mumbai Offshore,300000000,TRUE,25-06-2025,25-06-2026,MoPNG,Strategic energy asset
+P106,Urban Slum Redevelopment Housing Phase II,Ministry of Housing & Urban Affairs,Not Disclosed,Housing,Maharashtra,48000000,TRUE,12-04-2025,05-05-2025,CivicDataLab,High beneficiary sensitivity
+P107,Government Medical College Hostel Block,Ministry of Health & Family Welfare,Not Disclosed,Health,Karnataka,35000000,TRUE,14-04-2025,07-05-2025,CivicDataLab,Healthcare infrastructure
+P108,State Data Centre Cooling Upgrade,Ministry of Electronics & IT,Not Disclosed,IT,Tamil Nadu,27000000,TRUE,16-04-2025,09-05-2025,CivicDataLab,Critical IT reliability
+P109,Urban Riverfront Development Phase I,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Gujarat,52000000,TRUE,18-04-2025,11-05-2025,CivicDataLab,Environmental & urban impact
+P110,Public Transport Control Room Upgrade,Ministry of Transport,Not Disclosed,Transport,Delhi,31000000,TRUE,20-04-2025,13-05-2025,CivicDataLab,City mobility system
+P111,Rural Solar Power Mini-Grids,Ministry of New & Renewable Energy,Not Disclosed,Energy,Rajasthan,29000000,TRUE,22-04-2025,15-05-2025,CivicDataLab,Distributed energy rollout
+P112,State Prison Security Systems Upgrade,Ministry of Home Affairs,Not Disclosed,Infrastructure,Uttar Pradesh,42000000,TRUE,24-04-2025,17-05-2025,CivicDataLab,High security sensitivity
+P113,Urban Smart Parking System,Ministry of Housing & Urban Affairs,Not Disclosed,IT,Chandigarh,26000000,TRUE,26-04-2025,19-05-2025,CivicDataLab,Revenue-linked technology
+P114,Government Press Digitisation Project,Department of Publications,Not Disclosed,IT,Madhya Pradesh,19000000,TRUE,28-04-2025,21-05-2025,CivicDataLab,Document integrity
+P115,Public University Campus Electrification,Department of Higher Education,Not Disclosed,Energy,Odisha,24000000,TRUE,30-04-2025,23-05-2025,CivicDataLab,Campus-wide execution
+P116,Urban Water Supply Augmentation,Ministry of Jal Shakti,Not Disclosed,Water,Chennai,46000000,TRUE,02-05-2025,25-05-2025,CivicDataLab,Urban demand pressure
+P117,Government Research Laboratory Upgrade,Ministry of Science & Technology,Not Disclosed,Infrastructure,Pune,28000000,TRUE,04-05-2025,27-05-2025,CivicDataLab,Precision equipment
+P118,State Emergency Operations Centre,Ministry of Home Affairs,Not Disclosed,Infrastructure,Dehradun,39000000,TRUE,06-05-2025,29-05-2025,CivicDataLab,Disaster response
+P119,Urban Waste-to-Energy Facility,Ministry of Environment,Not Disclosed,Energy,Hyderabad,51000000,TRUE,08-05-2025,31-05-2025,CivicDataLab,Environmental compliance
+P120,Public Logistics Warehouse Automation,Ministry of Commerce,Not Disclosed,Infrastructure,Nagpur,33000000,TRUE,10-05-2025,02-06-2025,CivicDataLab,Supply chain efficiency
+P121,State Border Security Outpost Construction,Ministry of Home Affairs,Not Disclosed,Infrastructure,Arunachal Pradesh,37000000,TRUE,12-05-2025,04-06-2025,CivicDataLab,Strategic border location
+P122,Urban Heritage Building Restoration,Ministry of Culture,Not Disclosed,Infrastructure,Jaipur,25000000,TRUE,14-05-2025,06-06-2025,CivicDataLab,Heritage conservation
+P123,Government Training Institute Modernisation,Ministry of Skill Development,Not Disclosed,Education,Raipur,22000000,TRUE,16-05-2025,08-06-2025,CivicDataLab,Workforce development
+P124,Public Flood Forecasting Control Centre,Ministry of Jal Shakti,Not Disclosed,IT,Patna,31000000,TRUE,18-05-2025,10-06-2025,CivicDataLab,Climate risk monitoring
+P125,State Archives Digitisation Phase II,Department of Records,Not Disclosed,IT,Kolkata,20000000,TRUE,20-05-2025,12-06-2025,CivicDataLab,Data preservation
+P126,Urban Bicycle Sharing System,Ministry of Road Transport & Highways,Not Disclosed,Transport,Noida,27000000,TRUE,22-05-2025,14-06-2025,CivicDataLab,Sustainable transport
+P127,Government Food Storage Silos,Ministry of Consumer Affairs,Not Disclosed,Infrastructure,Amritsar,34000000,TRUE,24-05-2025,16-06-2025,CivicDataLab,Food security
+P128,Public Health Surveillance IT Platform,Ministry of Health & Family Welfare,Not Disclosed,IT,Bengaluru,38000000,TRUE,26-05-2025,18-06-2025,CivicDataLab,Epidemic monitoring
+P129,Urban Green Corridor Development,Ministry of Environment,Not Disclosed,Infrastructure,Surat,29000000,TRUE,28-05-2025,20-06-2025,CivicDataLab,Environmental planning
+P130,State Judicial Records Digitisation,Ministry of Law & Justice,Not Disclosed,IT,Chandigarh,21000000,TRUE,30-05-2025,22-06-2025,CivicDataLab,Legal data integrity
+P131,Rural Cold Storage Network Phase II,Ministry of Food Processing Industries,Not Disclosed,Infrastructure,Meerut,32000000,TRUE,01-06-2025,24-06-2025,CivicDataLab,Agricultural logistics
+P132,Urban Air Quality Monitoring Network,Ministry of Environment,Not Disclosed,IT,Delhi NCR,35000000,TRUE,03-06-2025,26-06-2025,CivicDataLab,Public health impact
+P133,Government Polytechnic Workshop Upgrade,Department of Technical Education,Not Disclosed,Education,Nashik,24000000,TRUE,05-06-2025,28-06-2025,CivicDataLab,Skill training
+P134,Public River Barrage Maintenance,Ministry of Jal Shakti,Not Disclosed,Infrastructure,Kanpur,41000000,TRUE,07-06-2025,30-06-2025,CivicDataLab,Water regulation
+P135,Urban Disaster Shelter Construction,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Bhubaneswar,36000000,TRUE,09-06-2025,02-07-2025,CivicDataLab,Disaster preparedness
+P136,Government Science Park Utilities Upgrade,Ministry of Science & Technology,Not Disclosed,Infrastructure,Mysuru,28000000,TRUE,11-06-2025,04-07-2025,CivicDataLab,Research infrastructure
+P137,State Transport Depot EV Charging,Ministry of Transport,Not Disclosed,Energy,Faridabad,26000000,TRUE,13-06-2025,06-07-2025,CivicDataLab,EV rollout
+P138,Urban Public Wi-Fi Network,Ministry of Electronics & IT,Not Disclosed,IT,Gurugram,23000000,TRUE,15-06-2025,08-07-2025,CivicDataLab,Digital inclusion
+P139,Public Grain Market Redevelopment,Ministry of Consumer Affairs,Not Disclosed,Infrastructure,Indore,34000000,TRUE,17-06-2025,10-07-2025,CivicDataLab,Market regulation
+P140,State Flood Relief Warehouse Construction,Ministry of Home Affairs,Not Disclosed,Infrastructure,Guwahati,37000000,TRUE,19-06-2025,12-07-2025,CivicDataLab,Emergency preparedness
+P141,Urban Sewage Pumping Station Upgrade,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Panaji,29000000,TRUE,21-06-2025,14-07-2025,CivicDataLab,Coastal infrastructure
+P142,Government Animal Research Facility,Department of Animal Husbandry,Not Disclosed,Infrastructure,Hisar,25000000,TRUE,23-06-2025,16-07-2025,CivicDataLab,Biosafety standards
+P143,Public Smart Meter Rollout Phase I,Ministry of Power,Not Disclosed,Energy,Bhopal,42000000,TRUE,25-06-2025,18-07-2025,CivicDataLab,Grid modernisation
+P144,State Cultural Heritage Mapping System,Ministry of Culture,Not Disclosed,IT,Udaipur,21000000,TRUE,27-06-2025,20-07-2025,CivicDataLab,Digital heritage
+P145,Urban Storm Drain Cleaning Program,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Thane,30000000,TRUE,29-06-2025,22-07-2025,CivicDataLab,Seasonal flood mitigation
+P146,Government Cold Chain Monitoring Platform,Ministry of Food Processing Industries,Not Disclosed,IT,Ludhiana,26000000,TRUE,01-07-2025,24-07-2025,CivicDataLab,Agricultural tech
+P147,Public University Hostel Renovation,Department of Higher Education,Not Disclosed,Housing,Aligarh,23000000,TRUE,03-07-2025,26-07-2025,CivicDataLab,Student welfare
+P148,State Disaster Early Warning System,Ministry of Home Affairs,Not Disclosed,IT,Itanagar,34000000,TRUE,05-07-2025,28-07-2025,CivicDataLab,Disaster risk reduction
+P149,Urban Electric Substation Upgrade,Ministry of Power,Not Disclosed,Energy,Patiala,38000000,TRUE,07-07-2025,30-07-2025,CivicDataLab,Critical power infrastructure
+P150,Public Transit Surveillance Network,Ministry of Transport,Not Disclosed,IT,Ahmedabad,41000000,TRUE,09-07-2025,01-08-2025,CivicDataLab,Public safety monitoring
+P151,Urban Metro Feeder Road Construction,Ministry of Road Transport & Highways,Not Disclosed,Infrastructure,Noida,46000000,true,2025-07-11,2025-08-03,CivicDataLab,High traffic impact
+P152,Government Nursing College Building,Ministry of Health & Family Welfare,Not Disclosed,Health,Raipur,32000000,true,2025-07-13,2025-08-05,CivicDataLab,Healthcare capacity expansion
+P153,State Sports Training Academy Phase I,Ministry of Youth Affairs & Sports,Not Disclosed,Infrastructure,Bhubaneswar,38000000,true,2025-07-15,2025-08-07,CivicDataLab,Event-linked urgency
+P154,Urban Waste Segregation Facility,Ministry of Environment,Not Disclosed,Environment,Surat,41000000,true,2025-07-17,2025-08-09,CivicDataLab,Environmental compliance
+P155,Government Polytechnic Hostel Construction,Department of Technical Education,Not Disclosed,Housing,Nagpur,27000000,true,2025-07-19,2025-08-11,CivicDataLab,Student welfare
+P156,Rural Drinking Water Treatment Unit,Ministry of Jal Shakti,Not Disclosed,Water,Alwar,29000000,true,2025-07-21,2025-08-13,CivicDataLab,Safe water access
+P157,Urban Fire Control Command Centre,Ministry of Home Affairs,Not Disclosed,Infrastructure,Faridabad,44000000,true,2025-07-23,2025-08-15,CivicDataLab,Emergency response system
+P158,Public Market Redevelopment Project,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Varanasi,35000000,true,2025-07-25,2025-08-17,CivicDataLab,Urban renewal impact
+P159,State IT Disaster Recovery Centre,Ministry of Electronics & IT,Not Disclosed,IT,Gandhinagar,31000000,true,2025-07-27,2025-08-19,CivicDataLab,Critical data resilience
+P160,Urban Sewage Treatment Expansion,Ministry of Jal Shakti,Not Disclosed,Water,Meerut,48000000,true,2025-07-29,2025-08-21,CivicDataLab,Public health sensitivity
+P161,Airport Apron Lighting Upgrade,Ministry of Civil Aviation,AAI,Aviation,Jabalpur,86000000,true,2024-01-01,2029-01-01,MoCA,Aviation safety critical
+P162,Airport Cargo Screening Systems,Ministry of Civil Aviation,AAI,Aviation,Coimbatore,91000000,true,2024-01-01,2029-01-01,MoCA,Security compliance
+P163,Airport Terminal Housekeeping Contract,Ministry of Civil Aviation,Adani Airports,Aviation,Trichy,83000000,true,2024-01-01,2029-01-01,MoCA,Vendor dominance
+P164,Airport Power Backup Systems,Ministry of Civil Aviation,GMR Airports,Aviation,Warangal,97000000,true,2024-01-01,2029-01-01,MoCA,Critical infrastructure
+P165,Airport Parking Automation Project,Ministry of Civil Aviation,Adani Airports,Aviation,Hubballi,88000000,true,2024-01-01,2029-01-01,MoCA,Revenue-linked concession
+P166,Airport Passenger Boarding Bridge Upgrade,Ministry of Civil Aviation,AAI,Aviation,Agartala,79000000,true,2024-01-01,2029-01-01,MoCA,Limited competition
+P167,Airport Terminal IT Network,Ministry of Civil Aviation,GMR Airports,Aviation,Kurnool,92000000,true,2024-01-01,2029-01-01,MoCA,Long-term operator control
+P168,Airport Baggage Handling Expansion,Ministry of Civil Aviation,Adani Airports,Aviation,Udaipur,101000000,true,2024-01-01,2029-01-01,MoCA,Vendor repeat pattern
+P169,Airport Access Road Maintenance,Ministry of Civil Aviation,AAI,Aviation,Imphal,74000000,true,2024-01-01,2029-01-01,MoCA,Remote region monopoly
+P170,Airport Terminal Commercial Leasing,Ministry of Civil Aviation,Adani Airports,Aviation,Gwalior,89000000,true,2024-01-01,2029-01-01,MoCA,Revenue concentration
+P171,Onshore Gas Processing Facility,Ministry of Petroleum & Natural Gas,Reliance Industries,Oil & Gas,Anantapur,340000000,true,2025-07-01,2026-07-01,MoPNG,Private sector concentration
+P172,Offshore Oil Rig Maintenance Block,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Mumbai Offshore,280000000,true,2025-07-05,2026-07-05,MoPNG,Strategic offshore asset
+P173,Onshore Crude Pipeline Expansion,Ministry of Petroleum & Natural Gas,Oil India Ltd,Oil & Gas,Duliajan,260000000,true,2025-07-09,2026-07-09,MoPNG,Regional PSU dominance
+P174,Basin Seismic Survey Contract,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Saurashtra Basin,230000000,true,2025-07-13,2026-07-13,MoPNG,Exploration concentration
+P175,Gas Compression Station Upgrade,Ministry of Petroleum & Natural Gas,Reliance Industries,Oil & Gas,Kakinada,310000000,true,2025-07-17,2026-07-17,MoPNG,High capital intensity
+P176,Onshore Refinery Utility Expansion,Ministry of Petroleum & Natural Gas,HPCL,Oil & Gas,Visakhapatnam,290000000,true,2025-07-21,2026-07-21,MoPNG,PSU asset expansion
+P177,Offshore Drilling Support Contract,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Krishna Offshore,270000000,true,2025-07-25,2026-07-25,MoPNG,Repeated offshore awards
+P178,Gas Storage Cavern Development,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Mangalore,250000000,true,2025-07-29,2026-07-29,MoPNG,Strategic energy storage
+P179,Pipeline SCADA System Upgrade,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Vadodara,220000000,true,2025-08-02,2026-08-02,MoPNG,Critical monitoring system
+P180,Onshore Oil Field Redevelopment,Ministry of Petroleum & Natural Gas,Cairn India,Oil & Gas,Barmer,330000000,true,2025-08-06,2026-08-06,MoPNG,High-value redevelopment
+P181,State Emergency Medical Dispatch Centre,Ministry of Health & Family Welfare,Not Disclosed,Health,Bhopal,39000000,true,2025-08-01,2025-08-24,CivicDataLab,Emergency response capacity
+P182,Urban Flood Monitoring Sensor Network,Ministry of Jal Shakti,Not Disclosed,IT,Patiala,34000000,true,2025-08-03,2025-08-26,CivicDataLab,Climate resilience
+P183,Public EV Bus Charging Hub,Ministry of Transport,Not Disclosed,Energy,Gurgaon,42000000,true,2025-08-05,2025-08-28,CivicDataLab,EV transition
+P184,Government Judicial Training Institute,Ministry of Law & Justice,Not Disclosed,Education,Jodhpur,26000000,true,2025-08-07,2025-08-30,CivicDataLab,Judicial capacity building
+P185,Urban Air Quality Command Centre,Ministry of Environment,Not Disclosed,IT,Delhi NCR,38000000,true,2025-08-09,2025-09-01,CivicDataLab,Public health monitoring
+P186,Public Cold Storage Cluster Phase III,Ministry of Food Processing Industries,Not Disclosed,Infrastructure,Muzaffarpur,36000000,true,2025-08-11,2025-09-03,CivicDataLab,Agricultural logistics
+P187,State Traffic Management Control Room,Ministry of Road Transport & Highways,Not Disclosed,IT,Ludhiana,33000000,true,2025-08-13,2025-09-05,CivicDataLab,Urban congestion
+P188,Urban Public Bicycle Docking System,Ministry of Housing & Urban Affairs,Not Disclosed,Transport,Ujjain,29000000,true,2025-08-15,2025-09-07,CivicDataLab,Sustainable mobility
+P189,Government Forensic Laboratory Expansion,Ministry of Home Affairs,Not Disclosed,Infrastructure,Ranchi,41000000,true,2025-08-17,2025-09-09,CivicDataLab,Law enforcement capacity
+P190,State Health Data Analytics Platform,Ministry of Health & Family Welfare,Not Disclosed,IT,Chennai,45000000,true,2025-08-19,2025-09-11,CivicDataLab,Digital health governance
+P191,Urban Riverfront Lighting System,Ministry of Housing & Urban Affairs,Not Disclosed,Energy,Nashik,31000000,true,2025-08-21,2025-09-13,CivicDataLab,Public space safety
+P192,Government Research Park Utilities,Ministry of Science & Technology,Not Disclosed,Infrastructure,Roorkee,28000000,true,2025-08-23,2025-09-15,CivicDataLab,Innovation infrastructure
+P193,State Disaster Communication Network,Ministry of Home Affairs,Not Disclosed,IT,Itanagar,34000000,true,2025-08-25,2025-09-17,CivicDataLab,Emergency communication
+P194,Urban Smart Street Poles Project,Ministry of Power,Not Disclosed,Energy,Panipat,36000000,true,2025-08-27,2025-09-19,CivicDataLab,Smart city rollout
+P195,Public Water Quality Testing Labs,Ministry of Jal Shakti,Not Disclosed,Health,Bareilly,30000000,true,2025-08-29,2025-09-21,CivicDataLab,Public safety assurance
+P196,State Border Surveillance Infrastructure,Ministry of Home Affairs,Not Disclosed,Infrastructure,Silchar,42000000,true,2025-08-31,2025-09-23,CivicDataLab,Strategic security
+P197,Urban Electric Bus Depot Upgrade,Ministry of Transport,Not Disclosed,Energy,Belgaum,38000000,true,2025-09-02,2025-09-25,CivicDataLab,EV fleet readiness
+P198,Government Skill University Campus,Ministry of Skill Development,Not Disclosed,Education,Bilaspur,41000000,true,2025-09-04,2025-09-27,CivicDataLab,Workforce development
+P199,Public Health Emergency Warehouse,Ministry of Health & Family Welfare,Not Disclosed,Infrastructure,Gaya,33000000,true,2025-09-06,2025-09-29,CivicDataLab,Medical logistics
+P200,Urban Solid Waste Tracking System,Ministry of Environment,Not Disclosed,IT,Salem,29000000,true,2025-09-08,2025-10-01,CivicDataLab,Transparency in waste handling
+P201,State Agriculture Market Information System,Ministry of Agriculture,Not Disclosed,IT,Hisar,26000000,true,2025-09-10,2025-10-03,CivicDataLab,Farmer price transparency
+P202,Urban Public Safety Drone Program,Ministry of Home Affairs,Not Disclosed,Infrastructure,Ghaziabad,45000000,true,2025-09-12,2025-10-05,CivicDataLab,Surveillance governance
+P203,Government Renewable Energy Monitoring Portal,Ministry of New & Renewable Energy,Not Disclosed,IT,Jaipur,32000000,true,2025-09-14,2025-10-07,CivicDataLab,Energy policy oversight
+P204,Urban Stormwater Sensor Network,Ministry of Jal Shakti,Not Disclosed,IT,Thiruvallur,30000000,true,2025-09-16,2025-10-09,CivicDataLab,Flood prevention
+P205,Public Transport Ticketing Integration System,Ministry of Transport,Not Disclosed,IT,Indore,37000000,true,2025-09-18,2025-10-11,CivicDataLab,Revenue leakage risk
+P206,State Wildlife Monitoring Infrastructure,Ministry of Environment,Not Disclosed,Infrastructure,Junagadh,28000000,true,2025-09-20,2025-10-13,CivicDataLab,Conservation oversight
+P207,Government Legal Case Management Platform,Ministry of Law & Justice,Not Disclosed,IT,Prayagraj,35000000,true,2025-09-22,2025-10-15,CivicDataLab,Judicial efficiency
+P208,Urban Public Wi-Fi Phase II,Ministry of Electronics & IT,Not Disclosed,IT,Moradabad,26000000,true,2025-09-24,2025-10-17,CivicDataLab,Digital inclusion
+P209,State Industrial Safety Control Room,Ministry of Labour,Not Disclosed,Infrastructure,Durgapur,31000000,true,2025-09-26,2025-10-19,CivicDataLab,Worker safety
+P210,Public Drinking Water Quality Dashboard,Ministry of Jal Shakti,Not Disclosed,IT,Haridwar,24000000,true,2025-09-28,2025-10-21,CivicDataLab,Water transparency
+P211,Urban Smart Traffic Camera Network,Ministry of Road Transport & Highways,Not Disclosed,IT,Aligarh,38000000,true,2025-09-30,2025-10-23,CivicDataLab,Traffic enforcement
+P212,Government Agricultural Extension Centres,Ministry of Agriculture,Not Disclosed,Infrastructure,Sangli,29000000,true,2025-10-02,2025-10-25,CivicDataLab,Farm outreach
+P213,State Public Distribution System Upgrade,Ministry of Consumer Affairs,Not Disclosed,IT,Balasore,33000000,true,2025-10-04,2025-10-27,CivicDataLab,Food security transparency
+P214,Urban Lake Water Quality Sensors,Ministry of Environment,Not Disclosed,IT,Udaipur,27000000,true,2025-10-06,2025-10-29,CivicDataLab,Ecological monitoring
+P215,Government Vocational Training Labs,Ministry of Skill Development,Not Disclosed,Education,Satna,22000000,true,2025-10-08,2025-10-31,CivicDataLab,Skill infrastructure
+P216,Public Flood Relief Coordination Platform,Ministry of Home Affairs,Not Disclosed,IT,Muzaffarnagar,31000000,true,2025-10-10,2025-11-02,CivicDataLab,Disaster logistics
+P217,Urban Smart Meter Analytics System,Ministry of Power,Not Disclosed,IT,Guntur,36000000,true,2025-10-12,2025-11-04,CivicDataLab,Energy usage transparency
+P218,Government Public Grievance Analytics Portal,Department of Administrative Reforms,Not Disclosed,IT,New Delhi,34000000,true,2025-10-14,2025-11-06,CivicDataLab,Citizen feedback oversight
+P219,State Digital Land Records Upgrade,Ministry of Rural Development,Not Disclosed,IT,Sitapur,38000000,true,2025-10-16,2025-11-08,CivicDataLab,Land transparency
+P220,Urban Emergency Alert Broadcast System,Ministry of Home Affairs,Not Disclosed,IT,Shimoga,42000000,true,2025-10-18,2025-11-10,CivicDataLab,Public safety communication
+P221,Urban Metro Station Electrical Works,Ministry of Urban Transport,Not Disclosed,Transport,Kanpur,46000000,true,2025-10-20,2025-11-12,CivicDataLab,High passenger impact
+P222,Government District Court Digitisation,Ministry of Law & Justice,Not Disclosed,IT,Ballia,28000000,true,2025-10-22,2025-11-14,CivicDataLab,Judicial transparency
+P223,Public Drainage Pumping Station Upgrade,Ministry of Jal Shakti,Not Disclosed,Water,Howrah,34000000,true,2025-10-24,2025-11-16,CivicDataLab,Urban flooding risk
+P224,Urban Electric Bus Charging Network,Ministry of Transport,Not Disclosed,Energy,Faridabad,41000000,true,2025-10-26,2025-11-18,CivicDataLab,EV transition
+P225,State Wildlife Rescue Centre,Ministry of Environment,Not Disclosed,Infrastructure,Bandipur,26000000,true,2025-10-28,2025-11-20,CivicDataLab,Ecological sensitivity
+P226,Public University Digital Library Platform,Department of Higher Education,Not Disclosed,IT,Ajmer,23000000,true,2025-10-30,2025-11-22,CivicDataLab,Academic access
+P227,Urban CCTV Command Centre Expansion,Ministry of Home Affairs,Not Disclosed,IT,Ghaziabad,38000000,true,2025-11-01,2025-11-24,CivicDataLab,Surveillance governance
+P228,Rural Health Equipment Supply Contract,Ministry of Health & Family Welfare,Not Disclosed,Health,Basti,19000000,true,2025-11-03,2025-11-26,CivicDataLab,Medical supply urgency
+P229,Public Food Grain Storage Warehouse,Ministry of Consumer Affairs,Not Disclosed,Infrastructure,Firozpur,36000000,true,2025-11-05,2025-11-28,CivicDataLab,Food security logistics
+P230,Urban Traffic Signal AI Optimisation,Ministry of Road Transport & Highways,Not Disclosed,IT,Noida,32000000,true,2025-11-07,2025-11-30,CivicDataLab,Automated traffic control
+P231,Airport Runway Edge Lighting Upgrade,Ministry of Civil Aviation,AAI,Aviation,Tezpur,82000000,true,2024-01-01,2029-01-01,MoCA,Aviation safety
+P232,Airport Terminal HVAC Modernisation,Ministry of Civil Aviation,AAI,Aviation,Vijayawada,91000000,true,2024-01-01,2029-01-01,MoCA,Energy efficiency
+P233,Airport Retail Concourse Operations,Ministry of Civil Aviation,Adani Airports,Aviation,Jaipur,99000000,true,2024-01-01,2029-01-01,MoCA,Revenue concentration
+P234,Airport Baggage Screening Upgrade,Ministry of Civil Aviation,GMR Airports,Aviation,Tirupati,94000000,true,2024-01-01,2029-01-01,MoCA,Security compliance
+P235,Airport Access Control Systems,Ministry of Civil Aviation,AAI,Aviation,Jammu,86000000,true,2024-01-01,2029-01-01,MoCA,Strategic location
+P236,Airport Terminal Power Substation,Ministry of Civil Aviation,AAI,Aviation,Silchar,78000000,true,2024-01-01,2029-01-01,MoCA,Single operator region
+P237,Airport Passenger Information Systems,Ministry of Civil Aviation,Adani Airports,Aviation,Amritsar,92000000,true,2024-01-01,2029-01-01,MoCA,Vendor repeat pattern
+P238,Airport Apron Drainage Works,Ministry of Civil Aviation,AAI,Aviation,Gaya,74000000,true,2024-01-01,2029-01-01,MoCA,Infrastructure maintenance
+P239,Airport Emergency Response Vehicles,Ministry of Civil Aviation,AAI,Aviation,Belgaum,81000000,true,2024-01-01,2029-01-01,MoCA,Safety-critical procurement
+P240,Airport Terminal Cleaning Services,Ministry of Civil Aviation,Adani Airports,Aviation,Ujjain,69000000,true,2024-01-01,2029-01-01,MoCA,Service contract repetition
+P241,Onshore Gas Gathering Station,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Ankleshwar,260000000,true,2025-10-01,2026-10-01,MoPNG,Pipeline hub dominance
+P242,Offshore Oil Logistics Support Base,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Mumbai Offshore,310000000,true,2025-10-05,2026-10-05,MoPNG,Strategic offshore dependency
+P243,Crude Oil Pipeline Looping Project,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Panipat,280000000,true,2025-10-09,2026-10-09,MoPNG,Refinery linkage
+P244,Gas Metering Station Upgrade,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Aurangabad,220000000,true,2025-10-13,2026-10-13,MoPNG,Monitoring integrity
+P245,Onshore Oil Well Workover Contract,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Mehsana,240000000,true,2025-10-17,2026-10-17,MoPNG,Repeated PSU awards
+P246,LPG Bottling Plant Automation,Ministry of Petroleum & Natural Gas,HPCL,Oil & Gas,Bhatinda,200000000,true,2025-10-21,2026-10-21,MoPNG,Public distribution relevance
+P247,Gas Compressor Overhaul Services,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Vijaipur,230000000,true,2025-10-25,2026-10-25,MoPNG,High uptime requirement
+P248,Refinery Wastewater Treatment Upgrade,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Haldia,270000000,true,2025-10-29,2026-10-29,MoPNG,Environmental compliance
+P249,Onshore Oil Storage Tank Expansion,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Narimanam,260000000,true,2025-11-02,2026-11-02,MoPNG,Strategic reserves
+P250,Gas Pipeline Cathodic Protection,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Ballabhgarh,210000000,true,2025-11-06,2026-11-06,MoPNG,Infrastructure longevity
+P251,Urban Smart Water Meter Rollout,Ministry of Jal Shakti,Not Disclosed,IT,Agra,34000000,true,2025-11-10,2025-12-02,CivicDataLab,Utility transparency
+P252,Government Emergency Call Centre Upgrade,Ministry of Home Affairs,Not Disclosed,IT,Rewa,29000000,true,2025-11-12,2025-12-04,CivicDataLab,Public safety
+P253,Public Hospital Oxygen Pipeline Network,Ministry of Health & Family Welfare,Not Disclosed,Health,Nanded,37000000,true,2025-11-14,2025-12-06,CivicDataLab,Critical healthcare infra
+P254,Urban Solid Waste Tracking Dashboard,Ministry of Environment,Not Disclosed,IT,Durg,26000000,true,2025-11-16,2025-12-08,CivicDataLab,Transparency in sanitation
+P255,State Transport GPS Fleet System,Ministry of Transport,Not Disclosed,IT,Bilaspur,31000000,true,2025-11-18,2025-12-10,CivicDataLab,Operational monitoring
+P256,Government Polytechnic Workshop Expansion,Department of Technical Education,Not Disclosed,Education,Solapur,24000000,true,2025-11-20,2025-12-12,CivicDataLab,Skill infrastructure
+P257,Urban Rainwater Harvesting Program,Ministry of Jal Shakti,Not Disclosed,Water,Thanjavur,28000000,true,2025-11-22,2025-12-14,CivicDataLab,Water sustainability
+P258,Public Crematorium Solar Electrification,Ministry of New & Renewable Energy,Not Disclosed,Energy,Alwar,21000000,true,2025-11-24,2025-12-16,CivicDataLab,Green transition
+P259,Government Digital Attendance System,Department of Administrative Reforms,Not Disclosed,IT,Bijnor,23000000,true,2025-11-26,2025-12-18,CivicDataLab,Administrative oversight
+P260,Urban Emergency Siren Network,Ministry of Home Affairs,Not Disclosed,Infrastructure,Rohtak,35000000,true,2025-11-28,2025-12-20,CivicDataLab,Disaster readiness
+P261,Urban Drain Desilting Automation Project,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Meerut,33000000,true,2025-12-01,2025-12-24,CivicDataLab,Seasonal flood mitigation
+P262,Government Women Polytechnic Campus,Department of Technical Education,Not Disclosed,Education,Ajmer,28000000,true,2025-12-03,2025-12-26,CivicDataLab,Gender inclusion infrastructure
+P263,Public District Treasury Digitisation,Ministry of Finance,Not Disclosed,IT,Faizabad,24000000,true,2025-12-05,2025-12-28,CivicDataLab,Financial transparency
+P264,Urban Smart Streetlight Control System,Ministry of Power,Not Disclosed,Energy,Bhilai,36000000,true,2025-12-07,2025-12-30,CivicDataLab,Energy efficiency
+P265,State Fisheries Cold Chain Network,Ministry of Fisheries,Not Disclosed,Infrastructure,Kakinada,41000000,true,2025-12-09,2026-01-01,CivicDataLab,Marine supply logistics
+P266,Government Teacher Training Institute Upgrade,Department of School Education,Not Disclosed,Education,Roorkee,22000000,true,2025-12-11,2026-01-03,CivicDataLab,Teacher capacity building
+P267,Urban Bus Depot Solar Rooftop Program,Ministry of New & Renewable Energy,Not Disclosed,Energy,Nellore,27000000,true,2025-12-13,2026-01-05,CivicDataLab,Green public transport
+P268,Public Veterinary Vaccine Storage Facility,Department of Animal Husbandry,Not Disclosed,Health,Bikaner,19000000,true,2025-12-15,2026-01-07,CivicDataLab,Animal health logistics
+P269,State Land Record Scanning Centre,Ministry of Rural Development,Not Disclosed,IT,Sultanpur,26000000,true,2025-12-17,2026-01-09,CivicDataLab,Land transparency
+P270,Urban Emergency Medical Dispatch Software,Ministry of Health & Family Welfare,Not Disclosed,IT,Satara,34000000,true,2025-12-19,2026-01-11,CivicDataLab,Healthcare response time
+P271,Airport Terminal Water Recycling System,Ministry of Civil Aviation,AAI,Aviation,Kolhapur,82000000,true,2024-01-01,2029-01-01,MoCA,Sustainability compliance
+P272,Airport Radar Communication Backup Unit,Ministry of Civil Aviation,AAI,Aviation,Tezu,87000000,true,2024-01-01,2029-01-01,MoCA,Aviation safety redundancy
+P273,Airport Passenger Queue Analytics Platform,Ministry of Civil Aviation,GMR Airports,Aviation,Kadapa,91000000,true,2024-01-01,2029-01-01,MoCA,Operational surveillance
+P274,Airport Retail Revenue Management System,Ministry of Civil Aviation,Adani Airports,Aviation,Bhuj,95000000,true,2024-01-01,2029-01-01,MoCA,Revenue concentration
+P275,Airport Terminal Structural Health Sensors,Ministry of Civil Aviation,AAI,Aviation,Bellary,86000000,true,2024-01-01,2029-01-01,MoCA,Preventive maintenance
+P276,Airport Apron Electric Ground Equipment,Ministry of Civil Aviation,AAI,Aviation,Shimla,78000000,true,2024-01-01,2029-01-01,MoCA,Low competition region
+P277,Airport Emergency Firefighting Foam Systems,Ministry of Civil Aviation,AAI,Aviation,Kurnool,83000000,true,2024-01-01,2029-01-01,MoCA,Safety critical procurement
+P278,Airport Integrated Security Command Centre,Ministry of Civil Aviation,Adani Airports,Aviation,Jodhpur,102000000,true,2024-01-01,2029-01-01,MoCA,Centralised control risk
+P279,Airport Terminal Smart Signage Network,Ministry of Civil Aviation,GMR Airports,Aviation,Tiruvannamalai,89000000,true,2024-01-01,2029-01-01,MoCA,Vendor technology lock-in
+P280,Airport Power Consumption Optimisation,Ministry of Civil Aviation,AAI,Aviation,Agra,81000000,true,2024-01-01,2029-01-01,MoCA,Energy optimisation
+P281,Offshore Gas Pipeline Shore Approach,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Paradip Offshore,290000000,true,2025-11-15,2026-11-15,MoPNG,Coastal energy infrastructure
+P282,Onshore Crude Transfer Pumping Station,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Mathura,260000000,true,2025-11-18,2026-11-18,MoPNG,Refinery linkage
+P283,Gas Leak Detection AI Platform,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Vadodara,230000000,true,2025-11-21,2026-11-21,MoPNG,Safety-critical monitoring
+P284,Offshore Oil Well Plugging Services,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Mumbai Offshore,300000000,true,2025-11-24,2026-11-24,MoPNG,End-of-life asset handling
+P285,Pipeline Right-of-Way Digitisation,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Rewari,210000000,true,2025-11-27,2026-11-27,MoPNG,Land compliance risk
+P286,LNG Terminal Berth Modernisation,Ministry of Petroleum & Natural Gas,Petronet LNG,Oil & Gas,Dahej,320000000,true,2025-11-30,2026-11-30,MoPNG,Strategic import infrastructure
+P287,Gas Turbine Maintenance Services,Ministry of Petroleum & Natural Gas,NTPC Gas,Oil & Gas,Dadri,240000000,true,2025-12-03,2026-12-03,MoPNG,Operational continuity
+P288,Onshore Oil Field Digital Twin System,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Narimanam,280000000,true,2025-12-06,2026-12-06,MoPNG,Advanced monitoring
+P289,Crude Storage Cavern Instrumentation,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Visakhapatnam,300000000,true,2025-12-09,2026-12-09,MoPNG,Strategic reserves
+P290,Gas Pipeline Integrity Survey Contract,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Hisar,220000000,true,2025-12-12,2026-12-12,MoPNG,Preventive safety
+P291,Urban School Safety CCTV Network,Ministry of Education,Not Disclosed,IT,Bareilly,26000000,true,2026-01-02,2026-01-25,CivicDataLab,Child safety
+P292,Government District Employment Portal,Ministry of Labour,Not Disclosed,IT,Etawah,23000000,true,2026-01-04,2026-01-27,CivicDataLab,Job transparency
+P293,Public Health Mobile Testing Vans,Ministry of Health & Family Welfare,Not Disclosed,Health,Dhar,31000000,true,2026-01-06,2026-01-29,CivicDataLab,Outreach healthcare
+P294,Urban Rain Gauge Sensor Network,Ministry of Jal Shakti,Not Disclosed,IT,Nainital,28000000,true,2026-01-08,2026-01-31,CivicDataLab,Climate monitoring
+P295,Government Digital File Tracking System,Department of Administrative Reforms,Not Disclosed,IT,Raigarh,25000000,true,2026-01-10,2026-02-02,CivicDataLab,Process transparency
+P296,Urban Smart Waste Bin Deployment,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Bhiwani,30000000,true,2026-01-12,2026-02-04,CivicDataLab,Sanitation monitoring
+P297,Public Hospital Telemedicine Hub,Ministry of Health & Family Welfare,Not Disclosed,IT,Chitradurga,34000000,true,2026-01-14,2026-02-06,CivicDataLab,Rural healthcare access
+P298,State Transport Driver Training Simulator,Ministry of Transport,Not Disclosed,IT,Sikar,27000000,true,2026-01-16,2026-02-08,CivicDataLab,Road safety
+P299,Urban Flood Early Warning Dashboard,Ministry of Jal Shakti,Not Disclosed,IT,Bardhaman,32000000,true,2026-01-18,2026-02-10,CivicDataLab,Disaster preparedness
+P300,Government Citizen Service Kiosk Network,Department of Administrative Reforms,Not Disclosed,IT,Thoothukudi,36000000,true,2026-01-20,2026-02-12,CivicDataLab,Service delivery access
+P301,Urban Multi-Level Parking Complex,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Gurgaon,48000000,true,2026-01-22,2026-02-14,CivicDataLab,Revenue-linked urban asset
+P302,Government ITI Workshop Modernisation,Department of Skill Development,Not Disclosed,Education,Bokaro,24000000,true,2026-01-24,2026-02-16,CivicDataLab,Skill infrastructure upgrade
+P303,Public District Hospital Fire Safety Works,Ministry of Health & Family Welfare,Not Disclosed,Health,Sambalpur,31000000,true,2026-01-26,2026-02-18,CivicDataLab,Patient safety compliance
+P304,Urban Smart Bus Stop Network,Ministry of Transport,Not Disclosed,Transport,Thane,36000000,true,2026-01-28,2026-02-20,CivicDataLab,Public transport usability
+P305,State Government Office Energy Audit Program,Ministry of Power,Not Disclosed,Energy,Shimla,22000000,true,2026-01-30,2026-02-22,CivicDataLab,Efficiency monitoring
+P306,Public Drinking Water Quality Sensors,Ministry of Jal Shakti,Not Disclosed,IT,Sonipat,29000000,true,2026-02-01,2026-02-24,CivicDataLab,Public health transparency
+P307,Urban CCTV Expansion for Market Areas,Ministry of Home Affairs,Not Disclosed,IT,Muzaffarnagar,34000000,true,2026-02-03,2026-02-26,CivicDataLab,Crowd safety
+P308,Government Medical Equipment Calibration Lab,Ministry of Health & Family Welfare,Not Disclosed,Health,Udaipur,26000000,true,2026-02-05,2026-02-28,CivicDataLab,Clinical accuracy
+P309,Public Electric Crematorium Construction,Ministry of Power,Not Disclosed,Energy,Haridwar,28000000,true,2026-02-07,2026-03-02,CivicDataLab,Environmental compliance
+P310,State Data Archival Storage Facility,Department of Records,Not Disclosed,Infrastructure,Kurnool,33000000,true,2026-02-09,2026-03-04,CivicDataLab,Long-term data preservation
+P311,Airport Terminal Roof Rehabilitation,Ministry of Civil Aviation,AAI,Aviation,Jorhat,79000000,true,2024-01-01,2029-01-01,MoCA,Structural safety
+P312,Airport Runway Surface Condition Monitoring,Ministry of Civil Aviation,AAI,Aviation,Porbandar,85000000,true,2024-01-01,2029-01-01,MoCA,Aviation safety analytics
+P313,Airport Passenger Flow Optimisation System,Ministry of Civil Aviation,GMR Airports,Aviation,Nanded,93000000,true,2024-01-01,2029-01-01,MoCA,Operational efficiency
+P314,Airport Terminal Cleaning Automation,Ministry of Civil Aviation,Adani Airports,Aviation,Ajmer,87000000,true,2024-01-01,2029-01-01,MoCA,Vendor service repetition
+P315,Airport Solar Power Integration,Ministry of Civil Aviation,AAI,Aviation,Kalaburagi,82000000,true,2024-01-01,2029-01-01,MoCA,Green aviation initiative
+P316,Airport Fuel Hydrant System Upgrade,Ministry of Civil Aviation,AAI,Aviation,Gondia,90000000,true,2024-01-01,2029-01-01,MoCA,Safety-critical asset
+P317,Airport Terminal Access Control Upgrade,Ministry of Civil Aviation,Adani Airports,Aviation,Silvassa,91000000,true,2024-01-01,2029-01-01,MoCA,Security centralisation
+P318,Airport Noise Monitoring Network,Ministry of Civil Aviation,AAI,Aviation,Salem,76000000,true,2024-01-01,2029-01-01,MoCA,Environmental compliance
+P319,Airport Emergency Power Backup Systems,Ministry of Civil Aviation,AAI,Aviation,Tehri,83000000,true,2024-01-01,2029-01-01,MoCA,Critical redundancy
+P320,Airport Terminal Digital Signage Upgrade,Ministry of Civil Aviation,GMR Airports,Aviation,Nellore,88000000,true,2024-01-01,2029-01-01,MoCA,Vendor technology lock-in
+P321,Gas Pipeline Compressor Station Expansion,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Shahjahanpur,240000000,true,2026-01-15,2027-01-15,MoPNG,Pipeline throughput increase
+P322,Onshore Oil Well Artificial Lift Upgrade,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Anand,260000000,true,2026-01-18,2027-01-18,MoPNG,Production optimisation
+P323,LNG Terminal Safety Instrumented Systems,Ministry of Petroleum & Natural Gas,Petronet LNG,Oil & Gas,Kochi,310000000,true,2026-01-21,2027-01-21,MoPNG,Import infrastructure safety
+P324,Crude Oil Tank Farm Fire Protection,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Panvel,290000000,true,2026-01-24,2027-01-24,MoPNG,High-risk asset protection
+P325,Gas Distribution City Network Phase IV,Ministry of Petroleum & Natural Gas,Adani Gas,Oil & Gas,Rewari,220000000,true,2026-01-27,2027-01-27,MoPNG,Private city gas dominance
+P326,Offshore Platform Structural Health Survey,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Bassein Offshore,300000000,true,2026-01-30,2027-01-30,MoPNG,Offshore integrity risk
+P327,Refinery Control Room Cybersecurity Upgrade,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Mathura,270000000,true,2026-02-02,2027-02-02,MoPNG,Industrial cyber risk
+P328,Gas Storage Terminal Automation,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Mahul,250000000,true,2026-02-05,2027-02-05,MoPNG,Strategic storage
+P329,Onshore Oil Gathering Pipeline Renewal,Ministry of Petroleum & Natural Gas,Oil India Ltd,Oil & Gas,Tinsukia,230000000,true,2026-02-08,2027-02-08,MoPNG,Ageing infrastructure
+P330,Crude Import Jetty Monitoring System,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Paradip,280000000,true,2026-02-11,2027-02-11,MoPNG,Port dependency
+P331,Urban Smart Floodgate Automation,Ministry of Jal Shakti,Not Disclosed,Water,Alappuzha,35000000,true,2026-02-13,2026-03-08,CivicDataLab,Coastal flood control
+P332,Government Digital Birth Registry Platform,Ministry of Health & Family Welfare,Not Disclosed,IT,Chikkaballapur,24000000,true,2026-02-15,2026-03-10,CivicDataLab,Civil registration
+P333,Public School Safety Alarm Systems,Ministry of Education,Not Disclosed,Infrastructure,Beed,21000000,true,2026-02-17,2026-03-12,CivicDataLab,Child safety
+P334,Urban Traffic Violation Analytics Platform,Ministry of Road Transport & Highways,Not Disclosed,IT,Bharuch,32000000,true,2026-02-19,2026-03-14,CivicDataLab,Enforcement transparency
+P335,State Government Cloud Migration Program,Ministry of Electronics & IT,Not Disclosed,IT,Kohima,38000000,true,2026-02-21,2026-03-16,CivicDataLab,Digital sovereignt
+P336,Public Hospital Pharmacy Automation,Ministry of Health & Family Welfare,Not Disclosed,IT,Sitamarhi,30000000,true,2026-02-23,2026-03-18,CivicDataLab,Medicine transparency
+P337,Urban Community Water ATMs,Ministry of Jal Shakti,Not Disclosed,Water,Bundi,27000000,true,2026-02-25,2026-03-20,CivicDataLab,Safe drinking water
+P338,Government Disaster Relief Inventory System,Ministry of Home Affairs,Not Disclosed,IT,Barpeta,34000000,true,2026-02-27,2026-03-22,CivicDataLab,Emergency logistics
+P339,Public Transport Passenger Feedback Platform,Ministry of Transport,Not Disclosed,IT,Alwar,25000000,true,2026-03-01,2026-03-24,CivicDataLab,Service accountability
+P340,Urban Public Toilet Monitoring Network,Ministry of Housing & Urban Affairs,Not Disclosed,IT,Karimnagar,29000000,true,2026-03-03,2026-03-26,CivicDataLab,Sanitation oversight
+P341,Urban Stormwater Pump Automation,Ministry of Jal Shakti,Not Disclosed,Water,Coimbatore,36000000,true,2026-03-05,2026-03-28,CivicDataLab,Urban flood mitigation
+P342,Government District Skill Centre Expansion,Ministry of Skill Development,Not Disclosed,Education,Buxar,24000000,true,2026-03-07,2026-03-30,CivicDataLab,Local employment generation
+P343,Public Hospital Biomedical Waste System,Ministry of Health & Family Welfare,Not Disclosed,Health,Anantapur,31000000,true,2026-03-09,2026-04-01,CivicDataLab,Healthcare compliance
+P344,Urban Smart Pedestrian Crossing Network,Ministry of Road Transport & Highways,Not Disclosed,Transport,Thrissur,29000000,true,2026-03-11,2026-04-03,CivicDataLab,Road safety improvement
+P345,State Secretariat Building Fire Audit,Ministry of Home Affairs,Not Disclosed,Infrastructure,Shillong,22000000,true,2026-03-13,2026-04-05,CivicDataLab,Fire safety compliance
+P346,Public University Examination Digitisation,Department of Higher Education,Not Disclosed,IT,Dibrugarh,26000000,true,2026-03-15,2026-04-07,CivicDataLab,Academic transparency
+P347,Urban Solar Streetlight Maintenance,Ministry of New & Renewable Energy,Not Disclosed,Energy,Ballari,28000000,true,2026-03-17,2026-04-09,CivicDataLab,Renewable upkeep
+P348,Government District e-Office Rollout,Department of Administrative Reforms,Not Disclosed,IT,Bhadohi,23000000,true,2026-03-19,2026-04-11,CivicDataLab,Process efficiency
+P349,Public Water Supply SCADA Integration,Ministry of Jal Shakti,Not Disclosed,IT,Solan,34000000,true,2026-03-21,2026-04-13,CivicDataLab,Utility monitoring
+P350,Urban Bus Priority Signal System,Ministry of Transport,Not Disclosed,Transport,Kolhapur,31000000,true,2026-03-23,2026-04-15,CivicDataLab,Public transport efficiency
+P351,Airport Terminal Glass Façade Replacement,Ministry of Civil Aviation,AAI,Aviation,Dimapur,82000000,true,2024-01-01,2029-01-01,MoCA,Structural safety
+P352,Airport Runway Rubber Removal Services,Ministry of Civil Aviation,AAI,Aviation,Jaisalmer,76000000,true,2024-01-01,2029-01-01,MoCA,Operational safety
+P353,Airport Passenger Assistance Systems,Ministry of Civil Aviation,GMR Airports,Aviation,Eluru,91000000,true,2024-01-01,2029-01-01,MoCA,Service quality
+P354,Airport Terminal Cleaning Robotics,Ministry of Civil Aviation,Adani Airports,Aviation,Aligarh,88000000,true,2024-01-01,2029-01-01,MoCA,Vendor technology adoption
+P355,Airport Apron Pavement Rehabilitation,Ministry of Civil Aviation,AAI,Aviation,Bhind,84000000,true,2024-01-01,2029-01-01,MoCA,Surface integrity
+P356,Airport Emergency Lighting Backup,Ministry of Civil Aviation,AAI,Aviation,Churu,79000000,true,2024-01-01,2029-01-01,MoCA,Critical redundancy
+P357,Airport Terminal Wi-Fi Upgrade,Ministry of Civil Aviation,Adani Airports,Aviation,Ambala,86000000,true,2024-01-01,2029-01-01,MoCA,Passenger data capture
+P358,Airport Noise Abatement Monitoring,Ministry of Civil Aviation,AAI,Aviation,Palakkad,77000000,true,2024-01-01,2029-01-01,MoCA,Environmental compliance
+P359,Airport Terminal Signage Wayfinding,Ministry of Civil Aviation,GMR Airports,Aviation,Chittoor,90000000,true,2024-01-01,2029-01-01,MoCA,Vendor design lock-in
+P360,Airport Baggage Claim Modernisation,Ministry of Civil Aviation,AAI,Aviation,Satna,83000000,true,2024-01-01,2029-01-01,MoCA,Passenger experience
+P361,Gas City Distribution Network Phase V,Ministry of Petroleum & Natural Gas,Adani Gas,Oil & Gas,Rohtak,230000000,true,2026-02-14,2027-02-14,MoPNG,Private network expansion
+P362,Offshore Pipeline Cathodic Protection,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Heera Offshore,310000000,true,2026-02-18,2027-02-18,MoPNG,Asset integrity
+P363,Crude Oil Terminal Tank Calibration,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Chennai Port,260000000,true,2026-02-22,2027-02-22,MoPNG,Measurement accuracy
+P364,Gas Turbine Control System Upgrade,Ministry of Petroleum & Natural Gas,NTPC Gas,Oil & Gas,Auraiya,240000000,true,2026-02-26,2027-02-26,MoPNG,Operational stability
+P365,Onshore Oil Well Casing Repair,Ministry of Petroleum & Natural Gas,Oil India Ltd,Oil & Gas,Digboi,220000000,true,2026-03-02,2027-03-02,MoPNG,Ageing asset risk
+P366,LNG Terminal Firefighting System,Ministry of Petroleum & Natural Gas,Petronet LNG,Oil & Gas,Ennore,320000000,true,2026-03-06,2027-03-06,MoPNG,High-risk infrastructure
+P367,Gas Pipeline Drone Surveillance,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Hisar,210000000,true,2026-03-10,2027-03-10,MoPNG,Security monitoring
+P368,Refinery Process Hazard Analysis Program,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Barauni,280000000,true,2026-03-14,2027-03-14,MoPNG,Industrial safety
+P369,Onshore Gas Dehydration Unit Upgrade,Ministry of Petroleum & Natural Gas,Reliance Industries,Oil & Gas,Godhra,300000000,true,2026-03-18,2027-03-18,MoPNG,Production efficiency
+P370,Crude Import Pipeline Leak Detection,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Paradip,270000000,true,2026-03-22,2027-03-22,MoPNG,Environmental protection
+P371,Urban Smart School Attendance Platform,Ministry of Education,Not Disclosed,IT,Begusarai,26000000,true,2026-03-25,2026-04-17,CivicDataLab,Education monitoring
+P372,Government Primary Health Inventory System,Ministry of Health & Family Welfare,Not Disclosed,IT,Mandsaur,29000000,true,2026-03-27,2026-04-19,CivicDataLab,Medicine availability
+P373,Public Transport Fare Analytics Engine,Ministry of Transport,Not Disclosed,IT,Alappuzha,24000000,true,2026-03-29,2026-04-21,CivicDataLab,Revenue transparency
+P374,Urban Water Leak Detection Sensors,Ministry of Jal Shakti,Not Disclosed,IT,Rewari,32000000,true,2026-03-31,2026-04-23,CivicDataLab,Non-revenue water
+P375,State Government HR Payroll Automation,Department of Personnel,Not Disclosed,IT,Kottayam,28000000,true,2026-04-02,2026-04-25,CivicDataLab,Administrative efficiency
+P376,Public Community Health Outreach Vans,Ministry of Health & Family Welfare,Not Disclosed,Health,Sawai Madhopur,30000000,true,2026-04-04,2026-04-27,CivicDataLab,Rural health access
+P377,Urban Emergency Traffic Corridor Marking,Ministry of Road Transport & Highways,Not Disclosed,Transport,Kharagpur,27000000,true,2026-04-06,2026-04-29,CivicDataLab,Emergency response
+P378,Government Digital Pension Verification,Ministry of Social Justice,Not Disclosed,IT,Nanded,23000000,true,2026-04-08,2026-05-01,CivicDataLab,Welfare transparency
+P379,Public Flood Shelter IoT Monitoring,Ministry of Home Affairs,Not Disclosed,IT,Dhemaji,34000000,true,2026-04-10,2026-05-03,CivicDataLab,Disaster readiness
+P380,Urban Solid Waste Collection Optimisation,Ministry of Housing & Urban Affairs,Not Disclosed,IT,Perambalur,31000000,true,2026-04-12,2026-05-05,CivicDataLab,Sanitation efficiency
+P421,Urban Integrated Command Control Centre,Ministry of Home Affairs,Not Disclosed,IT,Indore,48000000,true,2026-04-14,2026-05-07,CivicDataLab,Multi-agency coordination
+P422,Government District Data Warehouse,Ministry of Electronics & IT,Not Disclosed,IT,Chandrapur,34000000,true,2026-04-16,2026-05-09,CivicDataLab,Administrative analytics
+P423,Public Hospital Modular ICU Expansion,Ministry of Health & Family Welfare,Not Disclosed,Health,Katihar,39000000,true,2026-04-18,2026-05-11,CivicDataLab,Critical healthcare capacity
+P424,Urban Intelligent Traffic Junctions,Ministry of Road Transport & Highways,Not Disclosed,Transport,Panaji,36000000,true,2026-04-20,2026-05-13,CivicDataLab,Congestion mitigation
+P425,State Fire Services Fleet Modernisation,Ministry of Home Affairs,Not Disclosed,Infrastructure,Deoghar,31000000,true,2026-04-22,2026-05-15,CivicDataLab,Emergency readiness
+P426,Public University Campus Network Upgrade,Department of Higher Education,Not Disclosed,IT,Tinsukia,26000000,true,2026-04-24,2026-05-17,CivicDataLab,Academic connectivity
+P427,Urban Solid Waste Processing Plant,Ministry of Housing & Urban Affairs,Not Disclosed,Infrastructure,Bidar,42000000,true,2026-04-26,2026-05-19,CivicDataLab,Waste compliance
+P428,Government Polytechnic Skill Labs,Department of Technical Education,Not Disclosed,Education,Baramati,24000000,true,2026-04-28,2026-05-21,CivicDataLab,Industry readiness
+P429,Public Drinking Water Reservoir Automation,Ministry of Jal Shakti,Not Disclosed,Water,Karauli,33000000,true,2026-04-30,2026-05-23,CivicDataLab,Supply assurance
+P430,Urban Electric Bus Fleet Analytics,Ministry of Transport,Not Disclosed,IT,Shimoga,29000000,true,2026-05-02,2026-05-25,CivicDataLab,Operational transparency
+P431,Airport Runway Lighting Control Automation,Ministry of Civil Aviation,AAI,Aviation,Bhavnagar,88000000,true,2024-01-01,2029-01-01,MoCA,Aviation safety systems
+P432,Airport Terminal Passenger Flow Sensors,Ministry of Civil Aviation,GMR Airports,Aviation,Karwar,92000000,true,2024-01-01,2029-01-01,MoCA,Operational analytics
+P433,Airport Baggage Handling Maintenance,Ministry of Civil Aviation,Adani Airports,Aviation,Muzaffarpur,86000000,true,2024-01-01,2029-01-01,MoCA,Vendor lock-in
+P434,Airport Terminal Waste Management,Ministry of Civil Aviation,AAI,Aviation,Dhanbad,78000000,true,2024-01-01,2029-01-01,MoCA,Environmental compliance
+P435,Airport Passenger Emergency Response System,Ministry of Civil Aviation,GMR Airports,Aviation,Satara,91000000,true,2024-01-01,2029-01-01,MoCA,Safety assurance
+P436,Airport Terminal Retail Space Analytics,Ministry of Civil Aviation,Adani Airports,Aviation,Beawar,95000000,true,2024-01-01,2029-01-01,MoCA,Revenue optimisation
+P437,Airport Runway Friction Testing Services,Ministry of Civil Aviation,AAI,Aviation,Nawada,76000000,true,2024-01-01,2029-01-01,MoCA,Operational safety
+P438,Airport Terminal HVAC Predictive Maintenance,Ministry of Civil Aviation,GMR Airports,Aviation,Tumkur,89000000,true,2024-01-01,2029-01-01,MoCA,Energy efficiency
+P439,Airport Apron Surface Condition Sensors,Ministry of Civil Aviation,AAI,Aviation,Purnia,83000000,true,2024-01-01,2029-01-01,MoCA,Preventive monitoring
+P440,Airport Terminal Power Demand Forecasting,Ministry of Civil Aviation,Adani Airports,Aviation,Aluva,90000000,true,2024-01-01,2029-01-01,MoCA,Infrastructure planning
+P441,Gas City Distribution Network Phase VI,Ministry of Petroleum & Natural Gas,Adani Gas,Oil & Gas,Meerut,240000000,true,2026-04-15,2027-04-15,MoPNG,Urban gas dominance
+P442,Offshore Oil Platform Structural Retrofit,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Neelam Offshore,320000000,true,2026-04-18,2027-04-18,MoPNG,Asset life extension
+P443,Crude Oil Storage Tank Automation,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Mathura,280000000,true,2026-04-21,2027-04-21,MoPNG,Operational integrity
+P444,Gas Pipeline Smart Pigging Program,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Fatehabad,230000000,true,2026-04-24,2027-04-24,MoPNG,Preventive maintenance
+P445,LNG Terminal Berth Traffic Optimisation,Ministry of Petroleum & Natural Gas,Petronet LNG,Oil & Gas,Dahej,310000000,true,2026-04-27,2027-04-27,MoPNG,Import throughput
+P446,Refinery Digital Safety Permit System,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Bongaigaon,260000000,true,2026-04-30,2027-04-30,MoPNG,Process safety
+P447,Gas Compressor Predictive Analytics,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Vijaipur,250000000,true,2026-05-03,2027-05-03,MoPNG,Operational efficiency
+P448,Onshore Oil Well Surveillance Sensors,Ministry of Petroleum & Natural Gas,ONGC,Oil & Gas,Mehsana,270000000,true,2026-05-06,2027-05-06,MoPNG,Production oversight
+P449,Crude Import Jetty Digital Twin,Ministry of Petroleum & Natural Gas,IOCL,Oil & Gas,Paradip,300000000,true,2026-05-09,2027-05-09,MoPNG,Port risk monitoring
+P450,Gas Pipeline Emergency Shutoff Automation,Ministry of Petroleum & Natural Gas,GAIL,Oil & Gas,Rewari,220000000,true,2026-05-12,2027-05-12,MoPNG,Incident response
+P451,Urban Public School Asset Tracking,Ministry of Education,Not Disclosed,IT,Balasore,26000000,true,2026-05-14,2026-06-06,CivicDataLab,Education asset transparency
+P452,Government District Revenue Analytics Platform,Ministry of Finance,Not Disclosed,IT,Churu,29000000,true,2026-05-16,2026-06-08,CivicDataLab,Revenue monitoring
+P453,Public Primary Health Centre Upgrade,Ministry of Health & Family Welfare,Not Disclosed,Health,Sirohi,31000000,true,2026-05-18,2026-06-10,CivicDataLab,Healthcare accessibility
+P454,Urban Smart Drain Cover Sensors,Ministry of Jal Shakti,Not Disclosed,IT,Kalyani,28000000,true,2026-05-20,2026-06-12,CivicDataLab,Urban safety
+P455,State Transport Route Rationalisation System,Ministry of Transport,Not Disclosed,IT,Akola,32000000,true,2026-05-22,2026-06-14,CivicDataLab,Operational efficiency
+P456,Government District Legal Case Analytics,Ministry of Law & Justice,Not Disclosed,IT,Baripada,24000000,true,2026-05-24,2026-06-16,CivicDataLab,Judicial transparency
+P457,Urban Community Emergency Alert Panels,Ministry of Home Affairs,Not Disclosed,Infrastructure,Buxar,35000000,true,2026-05-26,2026-06-18,CivicDataLab,Public safety
+P458,Public Water Tank Structural Health Sensors,Ministry of Jal Shakti,Not Disclosed,IT,Mahoba,30000000,true,2026-05-28,2026-06-20,CivicDataLab,Infrastructure safety
+P459,State Government Pension Fraud Analytics,Ministry of Social Justice,Not Disclosed,IT,Chikmagalur,27000000,true,2026-05-30,2026-06-22,CivicDataLab,Welfare integrity
+P460,Urban Smart Street Vendor Mapping System,Ministry of Housing & Urban Affairs,Not Disclosed,IT,Kottarakkara,29000000,true,2026-06-01,2026-06-24,CivicDataLab,SME inclusion
+P461,Public Disaster Relief Camp Monitoring,Ministry of Home Affairs,Not Disclosed,IT,Dibrugarh,34000000,true,2026-06-03,2026-06-26,CivicDataLab,Humanitarian transparency
+P462,Government School Meal Supply Analytics,Ministry of Education,Not Disclosed,IT,Raichur,26000000,true,2026-06-05,2026-06-28,CivicDataLab,Nutrition oversight
+P463,Urban Noise Pollution Monitoring Network,Ministry of Environment,Not Disclosed,IT,Tirunelveli,28000000,true,2026-06-07,2026-06-30,CivicDataLab,Environmental health
+P464,State Government Asset Registry Platform,Department of Administrative Reforms,Not Disclosed,IT,Pilibhit,30000000,true,2026-06-09,2026-07-02,CivicDataLab,Asset accountability
+P465,Public Transport Accident Analytics System,Ministry of Transport,Not Disclosed,IT,Bhagalpur,32000000,true,2026-06-11,2026-07-04,CivicDataLab,Safety analysis
+P466,Urban River Embankment Health Monitoring,Ministry of Jal Shakti,Not Disclosed,IT,Malda,36000000,true,2026-06-13,2026-07-06,CivicDataLab,Flood resilience
+P467,Government Hospital Supply Chain Dashboard,Ministry of Health & Family Welfare,Not Disclosed,IT,Seoni,29000000,true,2026-06-15,2026-07-08,CivicDataLab,Medical logistics
+P468,State Employment Guarantee Analytics Portal,Ministry of Rural Development,Not Disclosed,IT,Palamu,31000000,true,2026-06-17,2026-07-10,CivicDataLab,Welfare transparency
+P469,Urban Public Park Asset Management System,Ministry of Environment,Not Disclosed,IT,Habra,24000000,true,2026-06-19,2026-07-12,CivicDataLab,Civic upkeep
+P470,Government Vehicle Fuel Usage Analytics,Ministry of Transport,Not Disclosed,IT,Chandannagar,27000000,true,2026-06-21,2026-07-14,CivicDataLab,Expense oversight
+P471,Public Emergency Shelter Capacity Dashboard,Ministry of Home Affairs,Not Disclosed,IT,Goalpara,33000000,true,2026-06-23,2026-07-16,CivicDataLab,Disaster readiness
+P472,State Agricultural Subsidy Analytics,Ministry of Agriculture,Not Disclosed,IT,Washim,28000000,true,2026-06-25,2026-07-18,CivicDataLab,Subsidy integrity
+P473,Urban Groundwater Level Monitoring Network,Ministry of Jal Shakti,Not Disclosed,IT,Chitrakoot,30000000,true,2026-06-27,2026-07-20,CivicDataLab,Water sustainability
+P474,Government Housing Allotment Transparency Portal,Ministry of Housing & Urban Affairs,Not Disclosed,IT,Dumka,26000000,true,2026-06-29,2026-07-22,CivicDataLab,Allocation fairness
+P475,Public Transport Fleet Maintenance Analytics,Ministry of Transport,Not Disclosed,IT,Bhandara,29000000,true,2026-07-01,2026-07-24,CivicDataLab,Operational efficiency
+P476,Urban Air Quality Compliance Dashboard,Ministry of Environment,Not Disclosed,IT,Kurnool,32000000,true,2026-07-03,2026-07-26,CivicDataLab,Health impact
+P477,State Disaster Fund Utilisation Tracker,Ministry of Home Affairs,Not Disclosed,IT,Barwani,34000000,true,2026-07-05,2026-07-28,CivicDataLab,Fiscal transparency
+P478,Government Teacher Attendance Analytics,Ministry of Education,Not Disclosed,IT,Sheopur,24000000,true,2026-07-07,2026-07-30,CivicDataLab,Education accountability
+P479,Urban Road Maintenance Prioritisation System,Ministry of Road Transport & Highways,Not Disclosed,IT,Rayagada,31000000,true,2026-07-09,2026-08-01,CivicDataLab,Infrastructure planning
+P480,Public Hospital Patient Wait-Time Analytics,Ministry of Health & Family Welfare,Not Disclosed,IT,Chandauli,29000000,true,2026-07-11,2026-08-03,CivicDataLab,Service efficiency
+P481,State Public Procurement Spend Dashboard,Ministry of Finance,Not Disclosed,IT,Sitapur,35000000,true,2026-07-13,2026-08-05,CivicDataLab,Spending oversight
+P482,Urban Slum Service Delivery Tracker,Ministry of Housing & Urban Affairs,Not Disclosed,IT,Gadag,28000000,true,2026-07-15,2026-08-07,CivicDataLab,Equity monitoring
+P483,Government Asset Auction Transparency System,Ministry of Finance,Not Disclosed,IT,Bokaro,30000000,true,2026-07-17,2026-08-09,CivicDataLab,Auction fairness
+P484,Public Transport Route Accessibility Mapping,Ministry of Transport,Not Disclosed,IT,Thiruvalla,26000000,true,2026-07-19,2026-08-11,CivicDataLab,Inclusive mobility
+P485,State Health Insurance Claim Analytics,Ministry of Health & Family Welfare,Not Disclosed,IT,Ambikapur,34000000,true,2026-07-21,2026-08-13,CivicDataLab,Fraud detection
+P486,Urban Solid Waste Contractor Performance Tracker,Ministry of Housing & Urban Affairs,Not Disclosed,IT,Kanchipuram,31000000,true,2026-07-23,2026-08-15,CivicDataLab,Vendor accountability
+P487,Government Land Acquisition Analytics Platform,Ministry of Rural Development,Not Disclosed,IT,Sehore,29000000,true,2026-07-25,2026-08-17,CivicDataLab,Land transparency
+P488,Public School Infrastructure Audit Dashboard,Ministry of Education,Not Disclosed,IT,Madhubani,26000000,true,2026-07-27,2026-08-19,CivicDataLab,Child safety
+P489,State Water Usage Compliance System,Ministry of Jal Shakti,Not Disclosed,IT,Raebareli,30000000,true,2026-07-29,2026-08-21,CivicDataLab,Resource management
+P490,Urban Traffic Violation Penalty Analytics,Ministry of Road Transport & Highways,Not Disclosed,IT,Barasat,32000000,true,2026-07-31,2026-08-23,CivicDataLab,Enforcement integrity
+P491,Government Crop Insurance Claim Tracker,Ministry of Agriculture,Not Disclosed,IT,Mandya,28000000,true,2026-08-02,2026-08-25,CivicDataLab,Farmer protection
+P492,Public Hospital Equipment Downtime Analytics,Ministry of Health & Family Welfare,Not Disclosed,IT,Chhindwara,30000000,true,2026-08-04,2026-08-27,CivicDataLab,Healthcare efficiency
+P493,Urban Drinking Water Tanker Monitoring System,Ministry of Jal Shakti,Not Disclosed,IT,Pilibanga,27000000,true,2026-08-06,2026-08-29,CivicDataLab,Water distribution oversight
+P494,State Government Vendor Blacklist Analytics,Ministry of Finance,Not Disclosed,IT,Satna,31000000,true,2026-08-08,2026-08-31,CivicDataLab,Procurement integrity
+P495,Public Transport Fuel Subsidy Analytics,Ministry of Transport,Not Disclosed,IT,Bellampalli,29000000,true,2026-08-10,2026-09-02,CivicDataLab,Subsidy oversight
+P496,Urban Tree Plantation Survival Tracking,Ministry of Environment,Not Disclosed,IT,Jalna,26000000,true,2026-08-12,2026-09-04,CivicDataLab,Environmental accountability
+P497,Government Disaster Compensation Analytics,Ministry of Home Affairs,Not Disclosed,IT,Siwan,34000000,true,2026-08-14,2026-09-06,CivicDataLab,Welfare integrity
+P498,Public Transport Driver Behaviour Analytics,Ministry of Transport,Not Disclosed,IT,Chittoor,28000000,true,2026-08-16,2026-09-08,CivicDataLab,Road safety
+P499,State Urban Development Spend Dashboard,Ministry of Housing & Urban Affairs,Not Disclosed,IT,Katni,32000000,true,2026-08-18,2026-09-10,CivicDataLab,Urban finance oversight
+P500,National Public Procurement Risk Index Platform,Ministry of Finance,Not Disclosed,IT,New Delhi,50000000,true,2026-08-20,2026-09-12,CivicDataLab,National-level risk aggregation
